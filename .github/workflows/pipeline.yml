@@ -1,15 +1,7 @@
 name: CI Pipeline
 on:
-  workflow_dispatch:
-    inputs:
-      example_input:
-        description: "An example input"
-        required: true
-        default: "staging"
-        type: choice
-        options:
-          - staging
-          - production
+  repository_dispatch:
+    types: [incident_report]
 jobs:
   checkout_envType:
     runs-on: ubuntu-latest
