@@ -14,6 +14,8 @@ jobs:
         run: |
           echo Add other actions to build,
           echo test, and deploy your project.
+          ls -la
+          cat .github/workflows/pipeline.yml
   incident-handler:
     runs-on: ubuntu-latest
     needs: checkout_envType
