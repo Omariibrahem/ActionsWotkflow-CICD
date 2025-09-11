@@ -14,3 +14,11 @@ jobs:
         run: |
           echo Add other actions to build,
           echo test, and deploy your project.
+  incident-handler:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Show inputs
+        run: |
+          echo "Event type: ${{ github.event.action }}"
+          echo "Severity: ${{ github.event.client_payload.severity }}"
+          echo "Service: ${{ github.event.client_payload.service }}"
