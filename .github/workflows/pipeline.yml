@@ -23,7 +23,7 @@ jobs:
       - name: Show inputs
         run: |
           echo "Event type: ${{ github.event.action }}"
-          echo "Severity: ${{ github.event.client_payload.severity }}"
+          echo "Severity Level: ${{ github.event.client_payload.severity }}"
           echo "Service: ${{ github.event.client_payload.service }}"
 
   docker_job:
